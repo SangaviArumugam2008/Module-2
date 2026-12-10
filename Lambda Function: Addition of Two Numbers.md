@@ -10,17 +10,17 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 ```
-def result(a, b):
-    print("Remainder:", a % b)
 
 a = int(input("Enter first integer: "))
 b = int(input("Enter second integer: "))
 
-result(a, b)
+f = lambda a, b: a + b
+print(f(a, b))
 ```
 
 ## Output
-<img width="1301" height="396" alt="image" src="https://github.com/user-attachments/assets/bbc9b477-6bc6-4934-9608-3e45d22ce169" />
+<img width="1353" height="367" alt="image" src="https://github.com/user-attachments/assets/c869225b-306d-4539-9ed0-388f4d68fb9f" />
+
 
 ## Result
 Program executed successfully.
